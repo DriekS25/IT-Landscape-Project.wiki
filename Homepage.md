@@ -10,5 +10,6 @@ Een Dockerfile heb je nodig om images te creëren. In dit tekstbestand zitten al
 docker build -t < imageNaam > .
 
 De -t in het commando zorgt ervoor dat je je image een naam kan geven zodat je later je container makkelijker terug kan vinden.
+
 Je hebt misschien al opgemerkt dat er een punt op het einde van het commando is. Die punt dient niet om een zin af te sluiten, maar die geeft aan dat je Docker moet zoeken naar een Dockerfile in de map waarin je bezig bent.
 ### DockerHub
