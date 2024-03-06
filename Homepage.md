@@ -14,3 +14,5 @@ Een Dockerfile heb je nodig om images te creëren. In dit tekstbestand zitten al
 * Je hebt misschien al opgemerkt dat `.` op het einde van het commando is. Die punt dient niet om een zin af te sluiten, maar die geeft aan dat je Docker moet zoeken naar een Dockerfile in de map waarin je bezig bent.
 
 Je kan een overzicht van je containers terugvinden op **DockerHub**. Hier kan je containers eenvoudig laten runnen, stoppen en zelfs verwijderen. De containernaam wordt altijd willekeurig gekozen.
+
+De volgende pagina zal instructies tonen om Docker te installeren.
