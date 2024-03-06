@@ -7,7 +7,7 @@ Een container image bevat alle bestanden die nodig zijn om de applicatie in de c
 ### Dockerfile
 Een Dockerfile heb je nodig om images te creëren. In dit tekstbestand zitten allerlei commando's die een container image vormgeven. Als je je Dockerfile wilt laten uitvoeren, dan ga via je terminal naar de map van je app en gebruik je volgend commando:
 
-`docker build -t < imageNaam > .`
+`docker build -t <imageNaam> .`
 
 De -t in het commando zorgt ervoor dat je je image een naam kan geven zodat je later je container makkelijker terug kan vinden.
 
